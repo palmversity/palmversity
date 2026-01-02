@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Palmversity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background: #1e8f5a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #145f3d;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #1e8f5a;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #1e8f5a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>?? Palmversity</h1>
+    <p>Learning. Growth. Opportunity.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Palmversity</h2>
+      <p>
+        Palmversity is a platform focused on education, skills development,
+        and creating opportunities for learners to grow and succeed.
+      </p>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="card">
+      <h2>Our Programs</h2>
+      <ul>
+        <li>Online Learning Resources</li>
+        <li>Skill Development Programs</li>
+        <li>Community & Mentorship</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Contact Us</h2>
+      <p>Email: info@palmversity.com</p>
+      <p>Follow us for updates and learning opportunities.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Palmversity. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
